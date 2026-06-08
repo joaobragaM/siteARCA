@@ -236,7 +236,7 @@ button {
 }
 
 .hero.home-hero {
-  background-image: url("assets/banner-home-husky.jpg");
+  background-image: url("/assets/banner-home-husky.jpg");
   background-position: center 55%;
 }
 
@@ -245,18 +245,18 @@ button {
 }
 
 .hero.castracao-hero {
-  background-image: url("assets/castracao-cat.jpg");
+  background-image: url("/assets/castracao-cat.jpg");
   background-position: center 48%;
 }
 
 .hero.adocao-hero {
-  background-image: url("assets/adocao-dog.jpg");
+  background-image: url("/assets/adocao-dog.jpg");
   background-position: center 25%;
   min-height: 315px;
 }
 
 .hero.contato-hero {
-  background-image: url("assets/banner-contato-phone.jpg");
+  background-image: url("/assets/banner-contato-phone.jpg");
   background-position: center 47%;
   min-height: 270px;
 }
